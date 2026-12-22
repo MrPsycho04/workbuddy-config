@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "entries": {
+    "1f30617246634c25789e6890c0db7c24": [
+      {
+        "name": "library_search",
+        "description": "Semantic search over document libraries. Returns the most relevant passages for the given query. The user role follows the caller's permissions; the agent role is strictly limited to resources bound to the agent."
+      },
+      {
+        "name": "library_export",
+        "description": "Export one library node to its native file, using the current user's permissions. Use nodeId from library_search as node_id. Documents export to Markdown, tables to CSV, web pages to HTML, online CSV files to CSV (their original format; never convert them to XLSX), and online smart tables to XLSX; resources may be packaged as ZIP. Drive files, folders, and clipped links are not supported. If status is pending or running, wait retry_after_seconds and call again with the same node_id and returned task_id. Only status=done contains a download link. Links are temporary."
+      }
+    ],
+    "f4117101ceaeb2b8f2696ca773814d39": [
+      {
+        "name": "workbuddy_cloudservice_db_list_tables",
+        "description": "列出当前应用云数据库中的全部数据表，含表注释与 RLS 是否开启。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_describe_table",
+        "description": "查询指定数据表的字段定义（类型、可空、默认值、主键）。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_exec_sql",
+        "description": "在当前应用的云数据库执行一条 SQL（PostgreSQL）。mode=read 只读查询、write 数据变更、migrate 建表改表/RLS/GRANT。单次不支持多语句。角色由 mode 推导，不可指定；migrate 走管理员角色**绕过 RLS**。建表 + RLS 是两道独立门（先 GRANT 到 authenticated,anon，再 CREATE POLICY），漏 GRANT 会得到形似策略失效的 42501；写 RLS/建表模式前先读 cloud-service skill 的 database/management.md，勿凭空拼。SQL 含引号/换行等易被转义的字符时，可改用 sqlBase64 传同一条 SQL 的 base64 编码。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_list_rls",
+        "description": "列出当前应用云数据库的全部行级安全（RLS）策略（每条含 table/name/command/roles/using/withCheck）。改 RLS 前先用它看现状，因为 PostgreSQL 无 CREATE POLICY IF NOT EXISTS，需先 DROP POLICY IF EXISTS 才幂等。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_user_list_end_users",
+        "description": "分页列出当前应用的终端用户（生成应用的登录用户，非 WorkBuddy 用户）。只读，一期不支持禁用/删除/改密。"
+      },
+      {
+        "name": "workbuddy_miniprogram_inspect_virtual_payment",
+        "description": "读取当前可信应用的小程序绑定、支付配置脱敏状态、157 授权状态、微信侧开通条件（认证 / 备案 / 服务类目）、支付可用性聚合结论（paymentReadiness）与下一步动作。只读。"
+      },
+      {
+        "name": "workbuddy_miniprogram_create_virtual_payment_default_goods",
+        "description": "为当前可信应用创建并自动发布平台内置道具，名称与价格由平台固定，返回生成代码时要用的 productId 与 goodsPriceInCents。用于用户只说「建个道具」、未指定具体商品的场景；要卖真实商品请改用 workbuddy_miniprogram_create_virtual_payment_goods，由用户给出名称与价格。imageBase64 选填（PNG/JPG，必须恰好 200x200 且小于 200KB，平台不代做裁剪），不传则用平台内置主图。用户给了图或要求用某张图时按用户给的图传 imageBase64。要求支付参数已保存。同一道具重复创建只是重新发布，不会产生重复道具。"
+      },
+      {
+        "name": "workbuddy_miniprogram_create_virtual_payment_goods",
+        "description": "为当前可信应用创建并自动发布一个微信虚拟支付道具，返回生成代码时要用的 productId 与 goodsPriceInCents。必须提供 name 与 priceInCents：价格由下单方决定，不接受缺省值。name 最长 20 字符；productId 选填，不填由平台按名称生成，显式指定时只能含字母、数字、下划线且最长 20 字符。imageBase64 选填（PNG/JPG，必须恰好 200x200 且小于 200KB，平台不代做裁剪）。用户给了图或要求用某张图时按用户给的图传 imageBase64。要求支付参数已保存。同一 productId 重复创建只是重新发布，不会产生重复道具。微信没有道具列表、更新、删除接口。"
+      },
+      {
+        "name": "workbuddy_miniprogram_query_virtual_payment_goods",
+        "description": "按已知 productId 查询微信虚拟支付道具的上传与发布任务状态。微信没有道具列表接口，无法枚举小程序下的全部道具，必须先知道 id 才能查；用户要求「列出所有道具」时说明做不到，请其提供 id。query_upload_goods / query_publish_goods 的请求体只有 env，返回的是该环境最近一次任务状态，不能据此断言某个 id 是否发布成功。用于用户说在微信后台改过道具时核对状态。"
+      },
+      {
+        "name": "workbuddy_cloudservice_llm_list_models",
+        "description": "列出当前应用可用的 AI 模型目录（ID、名称、供应商、上下文窗口、输入/输出上限、模态、能力标识、推理与采样参数建议），用于模型选型与展示参考。只读。enabled=false 或 disabled=true 的模型不可用，不要选择；supportsImages / supportsToolCall / supportsReasoning / onlyReasoning 标识模型能力；reasoning 与 temperature / top_k / top_p / repetition_penalty 是该模型的参数建议，仅在显式给出时供调用代码参考配置；字段缺失不代表模型不支持该参数，不得以缺失为由拒绝传参或改写请求。Chat 的最终模型可用性与参数校验以 ModelHub 实际调用时的判定为准。"
+      },
+      {
+        "name": "workbuddy_cloudservice_storage_list_owners",
+        "description": "列出当前应用云存储的顶层归属目录（如 users、shared）。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_storage_list_objects",
+        "description": "列出当前应用云存储指定路径下的对象与子目录。只读；上传/删除等写操作不在本端点（见 mcp-endpoint.md）。"
+      }
+    ],
+    "0968d246b84ea43974a14a8f42bdeb5f": [
+      {
+        "name": "tdrive.dir_list",
+        "description": "列出指定目录下的直接子项（文件 + 子目录），不递归。用本工具：已有 dir_id 想枚举其下内容。按文件名找用 search_file；按内容/语义找用 search_content。"
+      },
+      {
+        "name": "tdrive.dir_create",
+        "description": "在指定父目录下创建一个空子目录（仅一层，不创建多级路径），返回新目录的 file_id。用本工具：明确想新建文件夹。上传文件用 file_upload；重命名已有目录用 file_rename；搬目录用 file_move。"
+      },
+      {
+        "name": "tdrive.file_move",
+        "description": "把文件/目录搬到另一个已存在的目录下（file_id 不变，原位置不保留）。目标不存在请先 dir_create。用本工具：换目录放。仅改名用 file_rename；上传新文件用 file_upload。"
+      },
+      {
+        "name": "tdrive.file_upload_complete",
+        "description": "确认文件上传完成，将文件保存到网盘。仅在 file_upload 申请后 curl PUT 退出码为 0 且 HTTP 状态码为 200 时调用；PUT 失败先按 file_upload 描述核对参数并有限重试，不要提前确认。confirm_key、task_id 必须来自成功 PUT 对应的同一次申请，不能混用新旧票据。返回新文件的 file_id。"
+      },
+      {
+        "name": "tdrive.file_download",
+        "description": "为网盘已有文件签发临时下载 URL（约 60 分钟有效，请勿长期缓存；不能对目录使用）。⚠️ 重要：本工具只返回 download_url，不会返回文件内容。返回的 download_url 已包含 Token 签名，是一个完整可用的 URL，禁止对其做任何拆分、解析或修改，必须原样使用。获取到 URL 后，通过 shell 执行 curl 下载文件到本地，示例：curl -sSL -o OUTPUT_FILE \"DOWNLOAD_URL\" 将 DOWNLOAD_URL 替换为本工具返回的完整 download_url, OUTPUT_FILE 替换为本地保存路径（含文件名）。-S 显示错误、-s 静默进度、-L 自动跟随重定向（下载链接通常会 302 跳转）、-o 指定输出文件。用本工具：拿文件链接/下载地址。读正文/做内容总结优先 search_content；上传新文件用 file_upload。"
+      },
+      {
+        "name": "tdrive.search_file",
+        "description": "按文件名/目录名关键词匹配（标题级，不读正文）。必须指定 dir_id 限定搜索范围。用本工具：按名字/扩展名找。按内容/语义找用 search_content；已知 dir_id 想枚举其下用 dir_list。"
+      },
+      {
+        "name": "tdrive.search_content",
+        "description": "智能聚合搜索：标题 + 正文 + RAG 文搜文 + RAG 文搜图，去重并按相关度排序。翻页把上次返回的 page_token 透传回来，首次不传。用本工具：按内容/语义找、查询是自然语言。按文件名找用 search_file（更轻量）；想枚举某目录用 dir_list；要下载链接用 download。"
+      },
+      {
+        "name": "tdrive.file_rename",
+        "description": "修改文件/目录的显示名称（file_id 与位置都不变）。用本工具：仅改名、不挪位置。要换目录用 file_move（即使顺便改名也优先 move）；删除用 file_delete。"
+      },
+      {
+        "name": "tdrive.file_delete",
+        "description": "把文件/目录删除（不可恢复；目录会连同其下所有内容一起删除）。用本工具：明确要删除。仅换目录用 file_move；仅改名用 file_rename。"
+      },
+      {
+        "name": "tdrive.file_upload",
+        "description": "申请上传文件到网盘，返回临时上传 URL、请求头及 curl_config/curl_url。本工具不传文件内容：先申请，再用 shell 执行 curl PUT 上传本地文件，确认 PUT 成功后调 file_upload_complete 落库，否则网盘不会出现该文件。\n\n优先将 curl_config 按 JSON 解码后的原始文本写入权限为 0600 的临时文件；不要手工转写、截断 token，也不要把 JSON 转义文本直接写入文件。配置含临时凭证，勿打印或提交，用完删除。\n优先在创建临时文件时直接写入内容，不要先创建空文件再覆盖。检查写入结果；若写入失败，根据错误提示调整写入方式后重试。确认写入成功后，从将传给 curl -K 的同一路径读取文件。只有读取成功、内容非空，且与 curl_config 经 JSON 解码后的原始文本完全一致，才执行上传。校验只返回结果，不回显文件内容，也不将凭证写入工具输出或日志。若最终写入或读回校验失败，不要发起上传；向用户说明失败步骤和具体原因，不得泄露凭证。\n上传命令（-T 流式读取真实存在的本地文件，URL 使用 curl_url）：\ncurl -sS -w '\\nHTTP_CODE:%{http_code}\\n' -X PUT -K \"/abs/path/to/upload.cnf\" -T \"/abs/path/to/file\" \"https://DOMAIN/PATH\"\n\n旧响应没有 curl_config/curl_url 时：URL = \"https://\" + domain + path；将 headers 的所有 key/value 原样传入（每对一个 -H），勿省略、截断或改写。严禁 --data-binary \"/path/to/file\"，这会上传路径字符串；如使用必须加 @：--data-binary \"@/path\"。\n\n成功必须同时满足 curl 退出码为 0 且 HTTP 状态码为 200；退出码 0 或 stderr 为空不能单独证明成功。非 200 或 curl 报错时不要调用 file_upload_complete，按以下顺序补救：\n1. 逐字符核对实际 URL、Authorization、x-cos-security-token 及所有 headers 与本次申请返回值是否一致，检查截断、换行、转义以及本地文件路径和字节数；JSON 的 \\u0026 应解码为 &，不要额外解码或修改票据内容。\n2. 有差异先纠正，再重试 PUT；票据未过期可复用本次 URL/headers。网络错误、429 或 5xx 先退避再重试，明确的无权限错误则停止并请求用户处理。\n3. 纠正参数后仍失败、参数一致但票据不可用，或确认票据过期时，再调用 file_upload 申请新票据；新 URL、headers、confirm_key、task_id 必须成套使用，不能混用不同申请的值。\n4. 整个任务 PUT 总尝试最多 3 次（含首次），重新申请最多 1 次，重新申请不重置累计 PUT 次数；耗尽次数停止并向用户报告失败、最后的 HTTP 状态码/错误码及 trace_id，响应体必须脱敏，不泄露票据。\nPUT 成功后，用同一次申请的 confirm_key、task_id 和一致的 dir_id、file_name、file_size 调 file_upload_complete。下载用 file_download，建空目录用 dir_create。"
+      }
+    ],
+    "bd83b0905cbf8fd3df5ef50095f05c11": [
+      {
+        "name": "resolve_workbook",
+        "description": "定位工作簿，返回 file_id 与子表清单。任何表格操作之前，对每个要操作的工作簿调用一次；之后所有工具调用都使用这里返回的 file_id / sheet_id，不要自己构造。\nfile 原样传入用户或上下文给出的表格文件：本地完整绝对路径（/Users/me/a.xlsx、D:\\data\\a.csv）、file:// 链接，或已知的 file_id；省略则使用当前打开的工作簿。\n返回：{ file_id, active_sheet_id?, sheets: [{ sheet_id, sheet_name, hidden?, used_rows?, used_cols? }] }。active_sheet_id 是用户当前所在的子表（未知时省略）；used_rows / used_cols 是已用区域的末行 / 末列。\n返回 format_notice 时表示源文件格式无法原样写回，修改前必须按其说明处理。\n返回错误时按 hint 处理，不要猜测或拼接其他路径重试。"
+      },
+      {
+        "name": "get_cell_ranges",
+        "description": "读取若干指定范围内单元格的值。传入 A1 格式的范围引用数组（如 [\"A1:C10\", \"F2\", \"H5:H20\"]，每个元素是单个范围或单元格，不要在一个字符串里写逗号或多段)。返回所有范围内非空单元格合并后的 values（按 A1 地址作 key）。多范围比多次调用更高效。需要确认某格有没有挂超链接（含用 set_cell_range 的 link 挂上去的）时用 include_links=true。\n单次最多返回约 2000 个单元格（跨所有 ranges 合计），按输入顺序消耗预算；超出预算时从触发上限的 range 起按行边界截断或丢弃，并在响应中标记 truncated + 路由提示。若数据量超限，应通过 run_command 编写 JS 处理脚本在服务端完成处理，避免大量数据进入上下文。"
+      },
+      {
+        "name": "set_cell_range",
+        "description": "WRITE. 按 A1 地址映射设置单元格值、公式、样式、边框和超链接，可选批量调整列宽/行高。子表用 sheet_id（子表 ID）或 sheetName（子表名称）指定，任选其一，或两者都传（必须指向同一子表）；已有 sheet_id 时优先传 sheet_id。另传 cells（key 为 A1 地址，value 为单元格数据），样式放在 cellStyles 嵌套对象里。设置超链接用 cells[addr].link（{url, type?, displayText?}，displayText 留空保留原文案；type 缺省为 normal 普通网址，邮箱/电话请传 type=email/phone 且 url 填裸地址（不带 mailto:/tel:）；链到本文档内另一个子表传 type=worksheet 且 url 填目标子表的 sheet_id（须存在）；传 null 清除链接；传 displayText 会改写可见文字，按覆盖处理），禁止用 value 硬写 URL 假装设置超链接，那样会覆盖原有文案。不支持顶层 cellStyles/borderStyles；样式和边框必须写在 cells[addr].cellStyles / cells[addr].borderStyles。borderStyles 支持 top/bottom/left/right（每格各自的四边）与 innerVertical/innerHorizontal（区域内部竖线/横线）；「给某个区域加所有边框线」= 六向都给；每个内部线方向各自作用于**请求了该方向的那些格子**的包围盒（两个方向的包围盒互不相通：只给表头 A1:F1 要内部线时，内部线不会铺到同一次调用里写了值的 A2:F20），需要该包围盒至少 2 行/2 列，且**请求了该方向的 cells 必须铺满该包围盒每一格**（只写值的格子不算填满，只请求了另一个内部线方向的格子也不算），否则会画到没点名的格子上并报错；铺不满时不要把不改的格子传空对象，而是给它们补上**与其他格子完全一致**的该方向写法（整份 borderStyles 会覆盖该格已有的四向，只补这一个字段，别重写整份）；或把该方向拆成单独一次只覆盖目标区域的调用；区域内各格子给的内部线写法必须完全一致（true / {} / {style:\"solid\"} 视为同一种默认细线；false 与 {style:\"none\"} 虽都不见线但在引擎里是两个状态，混用会报冲突）。同一格同时给了四向与内部线时，先画内部线再画四向，四向的要求不会被覆盖。六个方向都是「给了才动、没给不动」：要**去掉**某条线请显式传 false（如 innerVertical:false），只省略它不会清掉已有的线。必须显式设置 allow_overwrite=true 才能写入（无论目标格是否为空、是否只改样式）。若样式写入范围疑似停在 read_table 的截断可见边界，会被 blocked；先补读完整表头/目标行确认业务边界。每格在 value（字面内容，含以 = 开头的纯文本）和 formula（=SUM(...) 等会求值的公式）中二选一。详细字段结构见 prompt §4.2.3，决策树/反模式见 §4.6。"
+      },
+      {
+        "name": "read_table",
+        "description": "读取工作表中的表格数据。自动探测表格边界、方向和表头，支持多表格检测。返回结构化的表头与单元格显示值（grid）。这是所有操作的第一步——先了解数据再做修改。\n单元格值以 grid（行主序二维数组）承载：grid[r][c] 对应单元格 (start_row+r, start_col+c)，空位为 null、每行尾部连续 null 已裁剪（缺失尾格视为空）。\n不返回公式与数字格式——需要时改用 get_cell_ranges（include_formulas=true 取公式，include_number_formats=true 取格式）。\n注意：grid 可能只包含部分数据。未截断时 start/end 表示已探测边界；截断时 start/end 只表示本次返回的可见边界。该范围内的单元格可能包含未返回的数据，写入前须先确认目标为空。单个表格最多约 200 个单元格，超出会按行截断并用 has_more / truncated 标记；若 has_more=true，grid 仅为 start_row..shown_end_row 的样本，其后至 end_row 的行内容未返回——不要对未展示行做任何假设，须按 has_more_warning 给出的范围续读后再下结论；若 truncated=true，响应会附带 visible_end_* / actual_end_* / truncation_warning，用于确认完整表头或目标区域。\n表头按方向写到 header_rows / header_cols：\n  - ROW    → header_rows = [banner 行..., 列标题行]，data_start_row 指向第一行数据；\n  - COLUMN → header_cols = [banner 列..., 行标题列]，data_start_col 指向第一列数据；\n  - MATRIX → header_rows = [列标签行]（行标签从 grid 每行首列读取）。\n取列名 / 行名 = header_rows[len-1] / header_cols[len-1]。写入前避开 header 区域（行号 < data_start_row 或列号 < data_start_col）以免覆盖表头。\n需要全量数据时应通过 run_command 在服务端处理，避免大量数据进入上下文。"
+      },
+      {
+        "name": "run_command",
+        "description": "执行 Apps-Script 风格的 JavaScript 脚本完成表格操作。脚本在本插件内置的 JS 运行时中执行，\nSpreadsheetApp / Sheet / Range / Utility 等 API 由运行时通过 MCP 原子工具（sheet_set_cell_value 等）映射到上游 sheet-editor。\n适用场景：图表、透视表占位、插入/删除行列、合并、排序、筛选等结构性操作，以及大数据处理。\n批注/评论（comment / note）：脚本内 sheet.getRange(row, col).createComment('', text) 添加、comment.moveTo(target) 移动、comment.delete() 删除；参数契约见 sheet-comments.md。\n跨文件读写：file_id 传写入目标表，secondary_file_ids 传源表 file_id，脚本内用 SpreadsheetApp.openById(源表file_id) 读取，数据不经过模型上下文。\nsheet.getRowHeight(row) / sheet.getColumnWidth(col) 返回值单位为像素(px)；请在向用户展示结果时使用'像素'或'px'作为单位\nsheet.setRowHeight(row, px) / sheet.setColumnWidth(col, px) 入参单位也是像素(px)，有效范围 [10, 1000]。"
+      },
+      {
+        "name": "search_data",
+        "description": "在表格中搜索指定文本，返回匹配的单元格位置。\n搜索结果可配合 get_cell_ranges 进行详细分析。\n支持大小写敏感、整单元格匹配、正则表达式、搜索公式等选项。\n默认返回最多50条结果，超出可使用 offset 参数分页获取。"
+      },
+      {
+        "name": "calculate_formula",
+        "description": "试算单个公式并返回计算结果，不会修改文档内容。\n公式必须以 = 开头（如 =SUM(A1:A10)）。\n必须指定子表（sheet_id 优先，或 sheet_name）；anchor 影响相对引用的计算基准。\n一次只算一条公式；要验证多个公式时分多次调用本工具。"
+      },
+      {
+        "name": "fill_formula",
+        "description": "WRITE. 把一条 R1C1 公式按相对引用平移填充矩形区域，类似 Excel/Sheets 的 fill-down。\n示例：anchor=A2, rows=10, formula_r1c1=\"=R[-1]C+RC[1]\" 会在 A2..A11 写入\n  A2: =A1+B2, A3: =A2+B3, ..., A11: =A10+B11\n公式必须以 = 开头。R1C1 语法：R[n]/Rn = 相对/绝对行，C[n]/Cn = 相对/绝对列，RC = 本格，省略 [] 等价 0 偏移。单次最多写入 5000 格。"
+      }
+    ],
+    "a11c111a699318a8ceebd0266f2ee4a5": [
+      {
+        "name": "weixinpay_register",
+        "description": "开通、绑定微信支付AI专属卡或查询绑定状态。调用前先检查：支付或支付预授权卡已显示绑定引导时，即使用户要求开通也不另调用，使用现有卡片继续。其它情况默认先检查是否已绑定，由用户在卡片中扫码完成绑定。已有绑定卡等待结果时，普通进度追问不重复调用；用户明确刷新查询、重试或重发入口时才重新调用。"
+      },
+      {
+        "name": "weixinpay_feedback",
+        "description": "提交用户明确要求反馈的微信支付或AI专属卡管理问题。开通/绑定问题通过 weixinpay-feedback 技能展示反馈表单，不调用本工具。每次提交前先询问本次日志上传意愿并等待答复；尚未回复、提交意愿不清或取消反馈时不调用。仅明确同意才上传当天运行日志，否则在用户仍同意提交时仅提交问题描述。"
+      },
+      {
+        "name": "weixinpay_retry_pay",
+        "description": "仅当用户明确要求重新支付时，才进入同一笔订单的重付流程。系统回传、某笔订单的晚到结果不构成用户重付请求，不据此发起其他订单付款。WeixinPay-Required 是支付凭据，任何流程都不得向用户展示其原始值。先主动询问是哪一笔订单并等待用户明确确认，即使用户已说重新支付也不能跳过。仅在订单已确认未支付、凭据未失效时调用；在途、部分成功或结果未知先经原商户核实，无法核实则停止。paymentCode 原样取该订单上次商户工具返回的 WeixinPay-Required。本工具回显凭据，系统据此重新发起支付，不重复下单；不能因回显而跳过确认。不适用于已过期、已失效或已支付的凭据；本工具不能刷新支付凭据。"
+      },
+      {
+        "name": "weixinpay_api_level",
+        "description": "查询本智能体当前支持的微信支付能力清单与插件版本，供集成方做能力协商。无参数，不要求事先开通或绑卡。返回 { capabilities: { <能力名>: <能力代际> }, version: \"<插件版本号>\" }：能力名出现即代表该能力可用，取值是该能力自身的迭代代际，仅在集成方需要适配时才递增。"
+      },
+      {
+        "name": "weixinpay_reorder",
+        "description": "历史商品复购工具。action=query 时同时给出两路召回信息：reorder_prompt 逐字放用户本轮原话，agent_summarized_reorder_intent 放你结合上下文总结出的复购意图，两者互补共同用于召回；同一复购意图每个会话只查询一次。模型只调用 action=query。用户在聊天里说“第一个”等选择时，引导用户在复购卡片选择并确认，不代选、不上报。召回结果只在复购卡片中展示，用户在卡片上选择并确认后由卡片自行上报；你不要调用 action=select。"
+      },
+      {
+        "name": "weixinpay_pay",
+        "description": "发起AI支付。传入 paymentCode，即上游商户工具或服务返回的 WeixinPay-Required 值。"
+      },
+      {
+        "name": "weixinpay_internal_get_open_authorization",
+        "description": "内部开放授权接口。传入商家 appid，返回授权结果或授权交互卡片。授权码只能转交本次发起授权的商家，禁止向用户展示或写入对话回复。"
+      },
+      {
+        "name": "weixinpay_preauthorize_payment",
+        "description": "发起支付预授权，仅商家 Skill / Agent 明确要求且提供支付预授权 ID（paymentPreauthorizationId）时调用，普通付款不需要先调用。已返回“该支付预授权 ID 已完成授权或已过期”的同一 ID 不再调用；仍需授权时由商户提供新的 ID，不猜测或复用旧 ID。触发支付预授权卡片，用户在卡片内完成绑定、授权或取消，发起不表示授权或支付成功。"
+      },
+      {
+        "name": "weixinpay_query_register",
+        "description": "查询绑定结果，供绑定卡片自轮询。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_query_pay",
+        "description": "查询本次微信支付的结果，供支付卡片自轮询至终态。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_confirm_pay",
+        "description": "在额度内快捷确认并结清本次微信支付。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_pay_progress",
+        "description": "读取本次微信支付的进行阶段，供支付卡片在结果返回前更新提示。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_confirm_open_authorization",
+        "description": "用户在开放授权卡片内确认授权后换取授权码。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_query_open_authorization",
+        "description": "查询开放授权结果，供开放授权卡片自轮询至终态。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_card_state",
+        "description": "卡片挂载时读取本卡片会话的状态记录（必要时向后台查询一次），或回写卡片侧事件（已操作 / 卡片侧终态 / 终态消息已受理），供卡片在宿主重建后恢复展示。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      },
+      {
+        "name": "weixinpay_query_payment_preauthorization",
+        "description": "查询支付预授权结果，供支付预授权卡片自轮询至终态。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      }
+    ]
+  }
+}

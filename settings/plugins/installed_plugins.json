@@ -1,0 +1,414 @@
+{
+  "version": 2,
+  "plugins": {
+    "wecom-unified@workbuddy-wecom-unified": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-wecom-unified/wecom-unified/1.1.11",
+        "version": "1.1.11",
+        "installedAt": "2026-11-24T20:08:35.315Z",
+        "lastUpdated": "2026-12-14T14:18:31.207Z"
+      }
+    ],
+    "welcomemode-code@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/welcomemode-code/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.851Z",
+        "lastUpdated": "2026-12-16T12:51:44.365Z"
+      }
+    ],
+    "welcomemode-work@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/welcomemode-work/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.864Z",
+        "lastUpdated": "2026-12-16T12:51:44.373Z"
+      }
+    ],
+    "welcomemode-design@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/welcomemode-design/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "dependencies": [
+          "mcp-miora",
+          "ardot"
+        ],
+        "installedAt": "2026-11-24T20:14:15.872Z",
+        "lastUpdated": "2026-12-16T12:51:44.381Z"
+      }
+    ],
+    "welcomemode-claw@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/welcomemode-claw/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.880Z",
+        "lastUpdated": "2026-12-16T12:51:44.386Z"
+      }
+    ],
+    "interactionmode-craft@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/interactionmode-craft/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.892Z",
+        "lastUpdated": "2026-12-16T12:51:44.395Z"
+      }
+    ],
+    "interactionmode-ask@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/interactionmode-ask/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.900Z",
+        "lastUpdated": "2026-12-16T12:51:44.401Z"
+      }
+    ],
+    "interactionmode-plan@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/interactionmode-plan/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.909Z",
+        "lastUpdated": "2026-12-16T12:51:44.407Z"
+      }
+    ],
+    "interactionmode-expert@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/interactionmode-expert/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.917Z",
+        "lastUpdated": "2026-12-16T12:51:44.413Z"
+      }
+    ],
+    "interactionmode-quick@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/interactionmode-quick/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:15.923Z",
+        "lastUpdated": "2026-12-16T12:51:44.418Z"
+      }
+    ],
+    "prompt-common@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/prompt-common/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.147Z",
+        "lastUpdated": "2026-12-16T12:51:44.426Z"
+      }
+    ],
+    "skill-expert-manager@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-expert-manager/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.328Z",
+        "lastUpdated": "2026-12-16T12:51:44.437Z"
+      }
+    ],
+    "skill-workbuddy-finance-skill@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-workbuddy-finance-skill/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.396Z",
+        "lastUpdated": "2026-12-16T12:51:44.463Z"
+      }
+    ],
+    "skill-marketplace-skill-installer@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-marketplace-skill-installer/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.421Z",
+        "lastUpdated": "2026-12-16T12:51:44.468Z"
+      }
+    ],
+    "skill-recommend-experts@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-recommend-experts/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.485Z",
+        "lastUpdated": "2026-12-16T12:51:44.491Z"
+      }
+    ],
+    "skill-buddy-multimodal-generation@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-buddy-multimodal-generation/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.502Z",
+        "lastUpdated": "2026-12-16T12:51:44.511Z"
+      }
+    ],
+    "skill-buddy-image-processing@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-buddy-image-processing/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.529Z",
+        "lastUpdated": "2026-12-16T12:51:44.525Z"
+      }
+    ],
+    "skill-skill-creator@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-skill-creator/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.545Z",
+        "lastUpdated": "2026-12-16T12:51:44.537Z"
+      }
+    ],
+    "skill-sites@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-sites/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.552Z",
+        "lastUpdated": "2026-12-16T12:51:44.549Z"
+      }
+    ],
+    "skill-geo-map-compliance-guard@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-geo-map-compliance-guard/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.574Z",
+        "lastUpdated": "2026-12-16T12:51:44.554Z"
+      }
+    ],
+    "skill-wecom-media-upload@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-wecom-media-upload/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.585Z",
+        "lastUpdated": "2026-12-16T12:51:44.558Z"
+      }
+    ],
+    "skill-library@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-library/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.710Z",
+        "lastUpdated": "2026-12-16T12:51:44.618Z"
+      }
+    ],
+    "skill-workbuddy-office-routing@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-workbuddy-office-routing/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.726Z",
+        "lastUpdated": "2026-12-16T12:51:44.623Z"
+      }
+    ],
+    "skill-workbuddy-local-office-edit@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-workbuddy-local-office-edit/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.735Z",
+        "lastUpdated": "2026-12-16T12:51:44.640Z"
+      }
+    ],
+    "skill-cloud-service@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-cloud-service/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.755Z",
+        "lastUpdated": "2026-12-16T12:51:44.676Z"
+      }
+    ],
+    "skill-mini-program-development@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-mini-program-development/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.782Z",
+        "lastUpdated": "2026-12-16T12:51:44.716Z"
+      }
+    ],
+    "skill-wecom-forwarded-chat-resources@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-wecom-forwarded-chat-resources/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.787Z",
+        "lastUpdated": "2026-12-16T12:51:44.739Z"
+      }
+    ],
+    "skill-workbuddy-pdf@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-workbuddy-pdf/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.793Z",
+        "lastUpdated": "2026-12-16T12:51:44.767Z"
+      }
+    ],
+    "mcp-miora@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/mcp-miora/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.829Z",
+        "lastUpdated": "2026-12-16T12:51:44.796Z"
+      }
+    ],
+    "ardot@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/ardot/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.861Z",
+        "lastUpdated": "2026-12-16T12:51:44.840Z"
+      }
+    ],
+    "workbuddy-creative@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/workbuddy-creative/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:16.877Z",
+        "lastUpdated": "2026-12-16T12:51:44.869Z"
+      }
+    ],
+    "weixinpay@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/weixinpay/1.11.107",
+        "version": "1.11.107",
+        "installedAt": "2026-11-24T20:14:16.967Z",
+        "lastUpdated": "2026-12-22T16:58:42.673Z"
+      }
+    ],
+    "tencent-docs-plugin@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.016Z",
+        "lastUpdated": "2026-12-22T16:58:42.675Z"
+      }
+    ],
+    "workbuddy-sheetagent@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.053Z",
+        "lastUpdated": "2026-12-22T16:58:42.676Z"
+      }
+    ],
+    "workbuddy-pptx@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/workbuddy-pptx/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.079Z",
+        "lastUpdated": "2026-12-22T16:58:42.678Z"
+      }
+    ],
+    "workbuddy-docx@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.159Z",
+        "lastUpdated": "2026-12-22T16:58:42.680Z"
+      }
+    ],
+    "subscription-gate@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/subscription-gate/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.173Z",
+        "lastUpdated": "2026-12-22T16:58:42.704Z"
+      }
+    ],
+    "tencent-xmind@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/tencent-xmind/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.183Z",
+        "lastUpdated": "2026-12-22T16:58:42.706Z"
+      }
+    ],
+    "wecom-a2a-auth@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/wecom-a2a-auth/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-11-24T20:14:17.191Z",
+        "lastUpdated": "2026-12-22T16:58:42.708Z"
+      }
+    ],
+    "document-skills@cb_teams_marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/cb_teams_marketplace/document-skills/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-24T20:14:29.979Z",
+        "lastUpdated": "2026-12-22T16:58:42.686Z"
+      }
+    ],
+    "agent-browser@codebuddy-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/codebuddy-plugins-official/agent-browser/1.3.0",
+        "version": "1.3.0",
+        "installedAt": "2026-11-24T20:14:30.057Z",
+        "lastUpdated": "2026-12-22T16:58:42.702Z"
+      }
+    ],
+    "playwright-cli@codebuddy-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/codebuddy-plugins-official/playwright-cli/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-11-24T20:14:30.092Z",
+        "lastUpdated": "2026-12-22T16:58:42.723Z"
+      }
+    ],
+    "find-skills@codebuddy-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/codebuddy-plugins-official/find-skills/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-24T20:14:30.114Z",
+        "lastUpdated": "2026-12-22T16:58:42.741Z"
+      }
+    ],
+    "skill-recommend-plugins@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-recommend-plugins/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-12-04T21:34:57.142Z",
+        "lastUpdated": "2026-12-16T12:51:44.472Z"
+      }
+    ],
+    "skill-plugin-creator@workbuddy-builtin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/abdoeid/.workbuddy-ai/plugins/cache/workbuddy-builtin/skill-plugin-creator/5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "version": "5.12.5-wb.46571376.gfa32a818.ha2fc0562355a",
+        "installedAt": "2026-12-04T21:35:00.291Z",
+        "lastUpdated": "2026-12-16T12:51:44.545Z"
+      }
+    ]
+  }
+}

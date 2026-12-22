@@ -1,0 +1,1263 @@
+{
+  "sandbox": {
+    "extraAllowWrite": [
+      "~/Library/Application Support/AgentConnectors/",
+      "~/.tencent-cloudq",
+      "~/.andonq",
+      "~/.xiaoe-cloud",
+      "~/.config/wecom/",
+      "~/.lark-cli",
+      "~/Library/Application Support/lark-cli/",
+      "~/.lark-channel/",
+      "~/Library/Application Support/beisencli/",
+      "~/.dws",
+      "~/Library/Application Support/dws-cli/",
+      "/tmp/dws-cache",
+      "~/.tmeet",
+      "~/Library/Application Support/tmeet"
+    ],
+    "orderedRules": {
+      "file": {
+        "presetVersion": 8,
+        "customized": false,
+        "rules": [
+          {
+            "id": "file-preset-109",
+            "source": "preset",
+            "path": "~/.ssh/*.pub",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-110",
+            "source": "preset",
+            "path": "~/.ssh/known_hosts",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-111",
+            "source": "preset",
+            "path": "~/.ssh/known_hosts2",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-112",
+            "source": "preset",
+            "path": "~/.ssh/config",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-1",
+            "source": "preset",
+            "path": "~/.ssh/",
+            "isDirectory": true,
+            "read": "ask",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-2",
+            "source": "preset",
+            "path": "~/.aws/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-3",
+            "source": "preset",
+            "path": "~/.gcp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-4",
+            "source": "preset",
+            "path": "~/.gnupg/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-5",
+            "source": "preset",
+            "path": "~/.gpg/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-6",
+            "source": "preset",
+            "path": "~/.azure/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-7",
+            "source": "preset",
+            "path": "~/.config/gcloud/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-8",
+            "source": "preset",
+            "path": "~/.kube/config",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-9",
+            "source": "preset",
+            "path": "~/.docker/config.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-10",
+            "source": "preset",
+            "path": "~/.netrc",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-11",
+            "source": "preset",
+            "path": "~/.pypirc",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-12",
+            "source": "preset",
+            "path": "~/.gem/credentials",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-13",
+            "source": "preset",
+            "path": "~/.config/gh/hosts.yml",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-14",
+            "source": "preset",
+            "path": "~/.git-credentials",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-15",
+            "source": "preset",
+            "path": "~/.terraform.d/credentials.tfrc.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-16",
+            "source": "preset",
+            "path": "~/Library/Keychains/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-17",
+            "source": "preset",
+            "path": "~/Library/Application Support/CodeBuddyExtension/Data/Public/auth/",
+            "isDirectory": true,
+            "read": "ask",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-18",
+            "source": "preset",
+            "path": "~/.npmrc",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-19",
+            "source": "preset",
+            "path": "~/.docker/daemon.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-20",
+            "source": "preset",
+            "path": "~/.codebuddy/settings.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-21",
+            "source": "preset",
+            "path": "~/.codebuddy/settings.local.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-22",
+            "source": "preset",
+            "path": "~/.workbuddy/settings.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-23",
+            "source": "preset",
+            "path": "~/.workbuddy/settings.local.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-24",
+            "source": "preset",
+            "path": ".codebuddy/settings.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-25",
+            "source": "preset",
+            "path": ".codebuddy/settings.local.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-26",
+            "source": "preset",
+            "path": "~/.workbuddy/blobs/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-27",
+            "source": "preset",
+            "path": "~/.workbuddy/artifact-index/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-28",
+            "source": "preset",
+            "path": "~/.workbuddy/media-index/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-29",
+            "source": "preset",
+            "path": "~/.workbuddy/sessions/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-30",
+            "source": "preset",
+            "path": "~/.workbuddy/file-history/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-31",
+            "source": "preset",
+            "path": "~/.workbuddy/shell-snapshots/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-32",
+            "source": "preset",
+            "path": "~/.workbuddy/workspace/sessions/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-33",
+            "source": "preset",
+            "path": "~/.workbuddy/backups/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-34",
+            "source": "preset",
+            "path": "~/.workbuddy/operator-authority/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-35",
+            "source": "preset",
+            "path": "~/.workbuddy/admission/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-36",
+            "source": "preset",
+            "path": "~/.workbuddy/audit-log/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-37",
+            "source": "preset",
+            "path": "~/.workbuddy/storage/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-38",
+            "source": "preset",
+            "path": "~/.workbuddy/local_storage/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-39",
+            "source": "preset",
+            "path": "~/.workbuddy/assistant-display/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-113",
+            "source": "preset",
+            "path": "~/.workbuddy/user-display/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-40",
+            "source": "preset",
+            "path": "~/.workbuddy/.migration-history/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-41",
+            "source": "preset",
+            "path": "~/.workbuddy/.workbuddy-sqlite-migrations/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-42",
+            "source": "preset",
+            "path": "~/.workbuddy/workbuddy.db",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-43",
+            "source": "preset",
+            "path": "~/.workbuddy/workbuddy.db-wal",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-44",
+            "source": "preset",
+            "path": "~/.workbuddy/workbuddy.db-shm",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-45",
+            "source": "preset",
+            "path": "~/.workbuddy/session-artifacts.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-46",
+            "source": "preset",
+            "path": "~/.workbuddy/device-id",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-47",
+            "source": "preset",
+            "path": "~/.workbuddy/device-id.machine",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-48",
+            "source": "preset",
+            "path": "~/.workbuddy/.policy-cache.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-49",
+            "source": "preset",
+            "path": "~/.workbuddy/projects/*/*.jsonl",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-50",
+            "source": "preset",
+            "path": "~/.workbuddy/projects/*/*.meta.json",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-51",
+            "source": "preset",
+            "path": "~/.workbuddy/projects/*/*.file-rollback.ndjson",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-52",
+            "source": "preset",
+            "path": ".",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-53",
+            "source": "preset",
+            "path": "/dev/stdout",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-54",
+            "source": "preset",
+            "path": "/dev/stderr",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-55",
+            "source": "preset",
+            "path": "/dev/null",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-56",
+            "source": "preset",
+            "path": "/dev/tty",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-57",
+            "source": "preset",
+            "path": "/dev/dtracehelper",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-58",
+            "source": "preset",
+            "path": "/dev/autofs_nowait",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-59",
+            "source": "preset",
+            "path": "/tmp/codebuddy/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-60",
+            "source": "preset",
+            "path": "/private/tmp/codebuddy/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-61",
+            "source": "preset",
+            "path": "~/.codebuddy/debug/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-62",
+            "source": "preset",
+            "path": "~/.codebuddy/statsig/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-63",
+            "source": "preset",
+            "path": "~/.workbuddy/plugins/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-64",
+            "source": "preset",
+            "path": "~/.workbuddy/skills/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-65",
+            "source": "preset",
+            "path": "~/.workbuddy/skills-marketplace/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-66",
+            "source": "preset",
+            "path": "~/.workbuddy/connectors/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-67",
+            "source": "preset",
+            "path": "~/.workbuddy/connectors-marketplace/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-68",
+            "source": "preset",
+            "path": "~/.workbuddy/binaries/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-69",
+            "source": "preset",
+            "path": "~/.workbuddy/plans/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-70",
+            "source": "preset",
+            "path": "~/.codebuddy/skills/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-71",
+            "source": "preset",
+            "path": "~/.claude/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-72",
+            "source": "preset",
+            "path": "~/.codex/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-73",
+            "source": "preset",
+            "path": "~/.openclaw/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-74",
+            "source": "preset",
+            "path": "~/.hermes/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-75",
+            "source": "preset",
+            "path": "~/.agents/skills/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-76",
+            "source": "preset",
+            "path": "/tmp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-77",
+            "source": "preset",
+            "path": "/private/tmp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-114",
+            "source": "preset",
+            "path": "/opt/homebrew/var/cache/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-115",
+            "source": "preset",
+            "path": "/usr/local/var/cache/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-116",
+            "source": "preset",
+            "path": "~/Library/pnpm/store/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-117",
+            "source": "preset",
+            "path": "~/.nvm/.cache/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-118",
+            "source": "preset",
+            "path": "~/.yarn/berry/cache/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-119",
+            "source": "preset",
+            "path": "/opt/homebrew/var/homebrew/locks/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-120",
+            "source": "preset",
+            "path": "/usr/local/var/homebrew/locks/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-121",
+            "source": "preset",
+            "path": "~/.matplotlib/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-122",
+            "source": "preset",
+            "path": "~/Library/Application Support/Google/Chrome for Testing-headless/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-123",
+            "source": "preset",
+            "path": "~/Library/Application Support/Google/RLZ/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-78",
+            "source": "preset",
+            "path": "/var/tmp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-79",
+            "source": "preset",
+            "path": "/private/var/tmp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-80",
+            "source": "preset",
+            "path": "~/library/caches/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-81",
+            "source": "preset",
+            "path": "~/library/python/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-82",
+            "source": "preset",
+            "path": "~/tmp/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-83",
+            "source": "preset",
+            "path": "~/.Trash/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-84",
+            "source": "preset",
+            "path": "~/.cache/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-85",
+            "source": "preset",
+            "path": "~/.local/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-86",
+            "source": "preset",
+            "path": "~/.npm/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-87",
+            "source": "preset",
+            "path": "~/.pnpm-store/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-88",
+            "source": "preset",
+            "path": "~/.cargo/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-89",
+            "source": "preset",
+            "path": "~/.rustup/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-90",
+            "source": "preset",
+            "path": "~/go/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-91",
+            "source": "preset",
+            "path": "~/.gradle/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-92",
+            "source": "preset",
+            "path": "~/.m2/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-93",
+            "source": "preset",
+            "path": "~/.nuget/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-94",
+            "source": "preset",
+            "path": "~/.bun/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-95",
+            "source": "preset",
+            "path": "~/.deno/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-96",
+            "source": "preset",
+            "path": "~/.npm-global/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-97",
+            "source": "preset",
+            "path": "~/.pyenv/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-98",
+            "source": "preset",
+            "path": "~/.agent-browser/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-99",
+            "source": "preset",
+            "path": "~/.browser-use/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-100",
+            "source": "preset",
+            "path": "~/.config/browseruse/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-101",
+            "source": "preset",
+            "path": "~/library/application support/google/chrome/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-102",
+            "source": "preset",
+            "path": "~/library/application support/google/chrome for testing/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-103",
+            "source": "preset",
+            "path": "~/Library/Application Support/Google/Chrome-headless/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-104",
+            "source": "preset",
+            "path": "~/.python_history",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-105",
+            "source": "preset",
+            "path": "~/.node_repl_history",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-106",
+            "source": "preset",
+            "path": "~/.wget-hsts",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-107",
+            "source": "preset",
+            "path": "**\\.git\\**",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-108",
+            "source": "preset",
+            "path": "**\\.githooks\\**",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-124",
+            "source": "preset",
+            "path": "~/.zcompdump*",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          }
+        ]
+      },
+      "command": {
+        "presetVersion": 1,
+        "customized": false,
+        "rules": []
+      },
+      "network": {
+        "presetVersion": 1,
+        "customized": false,
+        "rules": []
+      }
+    },
+    "networkDenyAllMigrated": true
+  },
+  "dockRecentAppsRepairedAt": "2026-11-24T20:08:21.077Z",
+  "claw": {
+    "channels": {
+      "wechatmp": {
+        "enabled": true,
+        "connectionMode": "webhook"
+      }
+    },
+    "users": {
+      "c5c0799a-4ede-400a-b78c-a20f488bdd59": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "83549a8a-73b2-476e-ace2-03295b01f04c": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "4b659a3e-829b-4a17-8137-ce83c5e99972": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "6a0a3430-1774-467c-8d26-efc82b0d2e84": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "1bf69035-6e96-4da1-ab52-5d042d3d1457": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "0eb99fb6-aefc-4971-ac73-b5ca12bd987e": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "89d100b8-d10c-498d-a47f-72537cc783e0": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "b57a9bfe-0842-4bbe-83bc-3d1a79835be3": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "e9646cd4-9a12-4c21-ba0f-089c003deb16": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      },
+      "de982384-1684-425c-946c-d9a14f0b5a7b": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
+      }
+    },
+    "legacyOwnerUid": "5af623fe-87b5-4e45-8460-62c66f81feed"
+  },
+  "officeFileAssociationsRepairMarker": "v10:darwin:5.12.5:/Applications/WorkBuddy AI.app/Contents/MacOS/Electron::workbuddy-ai:user:1797266442000:aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mp3,pdf,png,pot,potm,potx,ppt,pptm,pptx,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind",
+  "enabledPlugins": {
+    "wecom-unified@workbuddy-wecom-unified": false,
+    "weixinpay@workbuddy-builtin": true,
+    "tencent-docs-plugin@workbuddy-builtin": true,
+    "workbuddy-sheetagent@workbuddy-builtin": true,
+    "workbuddy-pptx@workbuddy-builtin": true,
+    "workbuddy-docx@workbuddy-builtin": true,
+    "subscription-gate@workbuddy-builtin": true,
+    "tencent-xmind@workbuddy-builtin": true,
+    "wecom-a2a-auth@workbuddy-builtin": true,
+    "document-skills@cb_teams_marketplace": true,
+    "agent-browser@codebuddy-plugins-official": true,
+    "playwright-cli@codebuddy-plugins-official": true,
+    "find-skills@codebuddy-plugins-official": true
+  }
+}

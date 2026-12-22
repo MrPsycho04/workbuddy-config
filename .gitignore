@@ -1,0 +1,17 @@
+# Secrets — never commit
+models.json
+*.key
+*.pem
+.env
+.env.*
+.master.key
+connector-states.json
+connector-states.v3.json
+keyblob
+login-device-nonce
+device-id
+device-id.machine
+mcp.json
+.DS_Store
+backup/
+backup-*/

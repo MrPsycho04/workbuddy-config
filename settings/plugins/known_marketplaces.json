@@ -1,0 +1,71 @@
+{
+  "workbuddy-wecom-unified": {
+    "manifestName": "workbuddy-wecom-unified",
+    "type": "zip",
+    "source": {
+      "source": "zip",
+      "path": "https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
+      "url": "https://static.workbuddy.cn/wecom-skills/wecom-unified.zip"
+    },
+    "installLocation": "/Users/abdoeid/.workbuddy-ai/plugins/marketplaces/workbuddy-wecom-unified",
+    "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
+    "lastUpdated": "2026-12-22T17:02:19.276Z",
+    "autoUpdate": true,
+    "autoUpdateSource": "user",
+    "isBuiltIn": true
+  },
+  "workbuddy-builtin": {
+    "manifestName": "workbuddy-builtin",
+    "type": "directory",
+    "source": {
+      "source": "directory",
+      "path": "/Applications/WorkBuddy AI.app/Contents/Resources/app.asar.unpacked/resources/plugins/workbuddy-builtin"
+    },
+    "installLocation": "/Applications/WorkBuddy AI.app/Contents/Resources/app.asar.unpacked/resources/plugins/workbuddy-builtin",
+    "description": "Marketplace from /Applications/WorkBuddy AI.app/Contents/Resources/app.asar.unpacked/resources/plugins/workbuddy-builtin",
+    "lastUpdated": "2026-11-24T20:14:15.787Z",
+    "autoUpdate": false,
+    "isBuiltIn": true
+  },
+  "workbuddy-connector-plugins-official": {
+    "manifestName": "workbuddy-connector-plugins-official",
+    "type": "zip",
+    "source": {
+      "source": "zip",
+      "path": "https://download.codebuddy.ai/connector-agent-plugins/connector-plugins.zip",
+      "url": "https://download.codebuddy.ai/connector-agent-plugins/connector-plugins.zip"
+    },
+    "installLocation": "/Users/abdoeid/.workbuddy-ai/plugins/marketplaces/workbuddy-connector-plugins-official",
+    "description": "CodeBuddy 官方连接器配置索引",
+    "lastUpdated": "2026-12-22T15:00:06.776Z",
+    "autoUpdate": false
+  },
+  "cb_teams_marketplace": {
+    "manifestName": "cb_teams_marketplace",
+    "type": "zip",
+    "source": {
+      "source": "zip",
+      "path": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-de338e37-a9f8-420c-b110-650e8a928873.zip",
+      "url": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-de338e37-a9f8-420c-b110-650e8a928873.zip"
+    },
+    "installLocation": "/Users/abdoeid/.workbuddy-ai/plugins/marketplaces/cb_teams_marketplace",
+    "description": "Marketplace from https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-de338e37-a9f8-420c-b110-650e8a928873.zip",
+    "lastUpdated": "2026-11-24T20:14:24.153Z",
+    "autoUpdate": true,
+    "isBuiltIn": true
+  },
+  "codebuddy-plugins-official": {
+    "manifestName": "codebuddy-plugins-official",
+    "type": "zip",
+    "source": {
+      "source": "zip",
+      "path": "https://download.codebuddy.cn/plugin-marketplace/codebuddy-plugins-official-4b0e84ee-8c54-42d6-8e66-8d41060750a7.zip",
+      "url": "https://download.codebuddy.cn/plugin-marketplace/codebuddy-plugins-official-4b0e84ee-8c54-42d6-8e66-8d41060750a7.zip"
+    },
+    "installLocation": "/Users/abdoeid/.workbuddy-ai/plugins/marketplaces/codebuddy-plugins-official",
+    "description": "Marketplace from https://download.codebuddy.cn/plugin-marketplace/codebuddy-plugins-official-4b0e84ee-8c54-42d6-8e66-8d41060750a7.zip",
+    "lastUpdated": "2026-11-24T20:14:29.841Z",
+    "autoUpdate": true,
+    "isBuiltIn": true
+  }
+}
